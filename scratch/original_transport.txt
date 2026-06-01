@@ -1,0 +1,78 @@
+Created At: 2026-06-01T05:42:00Z
+Completed At: 2026-06-01T05:42:00Z
+File Path: `file:///c:/Users/chait/Desktop/Campus%20Compass/src/routes/transport.tsx`
+Total Lines: 237
+Total Bytes: 11942
+Showing lines 1 to 237
+The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
+1: import { createFileRoute } from "@tanstack/react-router";
+2: import { PageShell, PageHeader } from "@/components/layout/PageShell";
+3: import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
+4: import { AlertTriangle, Bus, MapPin, Building, Car } from "lucide-react";
+5: 
+6: export const Route = createFileRoute("/transport")({
+7:   head: () => ({
+8:     meta: [
+9:       { title: "Transport & Routes — Day Scholars & Hostellers · Campus Compass" },
+10:       { name: "description", content: "All V & G bus routes for Amrita Amaravati day scholars, with stop-by-stop timings. Hostel and own-transport guide." },
+11:       { property: "og:title", content: "Transport Routes — Amrita Amaravati" },
+12:       { property: "og:description", content: "V-1, V-2, V-3, G-1, G-2, G-3 routes with corrected timings." },
+13:     ],
+14:   }),
+15:   component: TransportPage,
+16: });
+17: 
+18: type Stop = { stop: string; time: string };
+19: type Route = { id: string; name: string; city: "Vijayawada" | "Guntur"; stops: Stop[] };
+20: 
+21: const ROUTES: Route[] = [
+22:   {
+23:     id: "V-1", name: "Vijayawada Route 1", city: "Vijayawada",
+24:     stops: [
+25:       { stop: "Poranki (Krishnaveni School Arch)", time: "7:08 AM" },
+26:       { stop: "Poranki Center", time: "7:10 AM" },
+27:       { stop: "Kamayyathopu", time: "7:16 AM" },
+28:       { stop: "Pappula Mill", time: "7:18 AM" },
+29:       { stop: "Liberty Hospital", time: "7:21 AM" },
+30:       { stop: "High School Road", time: "7:24 AM" },
+31:       { stop: "Patamata MeeSeva", time
+<truncated 9461 bytes>
+      <span className={`font-mono text-sm ${isCampus ? "font-bold text-primary" : "text-muted-foreground"}`}>{s.time}</span>
+201:                         </div>
+202:                       </li>
+203:                     );
+204:                   })}
+205:                 </ol>
+206:               </AccordionContent>
+207:             </AccordionItem>
+208:           ))}
+209:         </Accordion>
+210:       </section>
+211: 
+212:       {/* Hostellers */}
+213:       <section className="mx-auto max-w-7xl px-4 py-12 lg:px-8">
+214:         <div className="grid gap-6 lg:grid-cols-2">
+215:           <div className="rounded-2xl border border-border bg-card p-6 shadow-soft">
+216:             <div className="flex items-center gap-3"><Building className="h-5 w-5 text-primary" /><h3 className="font-display text-lg font-bold">Hostellers</h3></div>
+217:             <ul className="mt-3 space-y-2 text-sm text-muted-foreground">
+218:               <li>• Autos can be arranged from the college gate.</li>
+219:               <li>• <strong>Mangalagiri</strong> is a convenient transport hub.</li>
+220:               <li>• Mangalagiri has a Railway Station and Bus Station.</li>
+221:               <li>• Located between Vijayawada and Guntur.</li>
+222:             </ul>
+223:           </div>
+224:           <div className="rounded-2xl border border-border bg-card p-6 shadow-soft">
+225:             <div className="flex items-center gap-3"><Car className="h-5 w-5 text-primary" /><h3 className="font-display text-lg font-bold">Own transport</h3></div>
+226:             <ul className="mt-3 space-y-2 text-sm text-muted-foreground">
+227:               <li>• Enter through the main gate.</li>
+228:               <li>• Park near the gate in the designated area.</li>
+229:               <li>• Target arrival before 8:55 AM classes.</li>
+230:             </ul>
+231:           </div>
+232:         </div>
+233:       </section>
+234:     </PageShell>
+235:   );
+236: }
+237: 
+The above content shows the entire, complete file contents of the requested file.
